@@ -4,6 +4,6 @@ Goal: To analyze customer purchasing patterns, shopping trends, and buying behav
 
 Tools Used: Microsoft Excel
 
-**Concepts Used:Data Cleaning, Data Analysis, Pivot Tables, Charts, and Dashboard Development.
+Concepts Used:Data Cleaning, Data Analysis, Pivot Tables, Charts, and Dashboard Development.
 
 Software: Microsoft Excel 2021
